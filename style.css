@@ -1,0 +1,145 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial;
+    background: #eef3ff;
+}
+
+header {
+    background: #1f2a44;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.subheader {
+    background: #2d6cdf;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #333;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #2d6cdf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover { background: #1e4fb0; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background: #222;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    text-align: center;
+    padding: 6px;
+    border-bottom: 1px solid #eee;
+}
+
+.present { background: #d9f9d9; color: #1b7f1b; font-weight: bold; }
+.absent { background: #ffd6d6; color: #b30000; font-weight: bold; }
+
+.timebar {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.flex {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;
+    min-width: 300px;
+}
+
+footer {
+    background: #1f2a44;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* GUIDE OVERLAY */
+#guide {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.guide-box {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.guide-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.guide-buttons button {
+    flex: 1;
+}

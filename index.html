@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DCSE SEM III Attendance System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="startGuide()">
+
+<div id="guide">
+    <div class="guide-box">
+        <h3 id="gTitle">Welcome</h3>
+        <p id="gText">This system helps you manage attendance step by step.</p>
+
+        <div class="guide-buttons">
+            <button onclick="skipGuide()">Skip</button>
+            <button onclick="nextStep()">Next</button>
+        </div>
+    </div>
+</div>
+
+<header>DCSE SEM III Attendance System</header>
+<div class="subheader">Government Polytechnic Warangal - Sample Academic Application</div>
+
+<div class="container">
+
+<div class="timebar">
+Current IST: <span id="ist"></span>
+</div>
+
+<div class="card">
+    <h3>Mark Attendance</h3>
+
+    <label>Subject</label>
+    <select id="subject">
+        <option value="SC-301|Applied Engineering Mathematics">SC-301 - Applied Engineering Mathematics</option>
+        <option value="EC-302|Digital Electronics">EC-302 - Digital Electronics</option>
+        <option value="CS-303|Data Structures Through C">CS-303 - Data Structures Through C</option>
+        <option value="CS-304|OOPS Through C++">CS-304 - OOPS Through C++</option>
+        <option value="CS-305|Computer Organisation and Architecture">CS-305 - Computer Organisation and Architecture</option>
+        <option value="CS-306|Computer Networks">CS-306 - Computer Networks</option>
+    </select>
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Time</label>
+    <input type="time" id="time">
+
+    <label>Present PINs</label>
+    <textarea id="present" placeholder="Example: 1,2,5,7"></textarea>
+
+    <button onclick="save()">Save Attendance</button>
+</div>
+
+<div class="card">
+    <h3>Filter History</h3>
+
+    <label>Subject Code</label>
+    <select id="hSubject">
+        <option value="">Select Subject</option>
+        <option value="SC-301">SC-301</option>
+        <option value="EC-302">EC-302</option>
+        <option value="CS-303">CS-303</option>
+        <option value="CS-304">CS-304</option>
+        <option value="CS-305">CS-305</option>
+        <option value="CS-306">CS-306</option>
+    </select>
+
+    <label>Date</label>
+    <input type="date" id="hDate">
+
+    <button onclick="history()">Load History</button>
+</div>
+
+<div id="output"></div>
+
+</div>
+<button onclick="exportCSV()">Export CSV</button> 
+<footer>
+DCSE SEM III Attendance System | Government Polytechnic Warangal | Academic Record Management Tool
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
